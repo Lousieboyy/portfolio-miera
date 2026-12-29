@@ -1,526 +1,218 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hzqhmiera | Cloud Computing Student Portfolio</title>
-  <!-- Font Awesome 6 for premium vector icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <!-- Google Fonts: Space Grotesk (headings) and Plus Jakarta Sans (body) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <!-- Stylesheets -->
-  <link rel="stylesheet" href="styles.css?v=47">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hzqhmiera | Cloud Computing &amp; Software Portfolio</title>
+<meta name="description" content="Portfolio of Nurul Haziqah Ummira, a cloud computing student at UTeM building practical applications, database systems and cloud-connected solutions.">
+<meta name="theme-color" content="#6D28D9">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 5l25-3 2 25-26 3z' fill='%236D28D9'/%3E%3Cpath d='M9 8h4v6h6V8h4v16h-4v-6h-6v6H9z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/img/haziqah-cutout.webp" as="image">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="css/torn.css">
+<link rel="stylesheet" href="css/site.css">
+<script>
+/* Intro only when scripts run and motion is welcome. If anything stalls, the page shows itself. */
+(function(h){h.classList.add('js');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&!/nointro/.test(location.search)){h.classList.add('intro');
+window.__bail=setTimeout(function(){h.classList.remove('intro');h.classList.add('landed')},7000)}else h.classList.add('landed')})(document.documentElement)
+</script>
 </head>
 <body>
-  <!-- 3D anime sakura scene (Three.js), fixed behind the whole page -->
-  <canvas id="sakura-stage" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Skip to content</a>
+<div class="sky" aria-hidden="true"></div>
+<div class="frame" aria-hidden="true"></div>
+<div class="cover" aria-hidden="true"></div>
+<canvas id="stage" aria-hidden="true"></canvas>
+<button class="skip-intro" type="button">Skip intro</button>
 
-  <!-- Welcome Screen Preloader -->
-  <div id="welcome-screen" class="welcome-screen">
-    <div class="welcome-content">
-      <div class="welcome-logo">Hzqhmiera<span class="dot">.</span></div>
-      <div class="welcome-progress-bar">
-        <div class="welcome-progress-fill"></div>
-      </div>
-      <div class="welcome-greeting">Welcome to my space</div>
+<header class="top">
+  <a class="logo" href="#home">Hzqhmiera<span>.</span></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="talk" href="#contact">Let's Talk</a>
+</header>
+
+<main id="main">
+<section id="home" class="hero">
+  <div class="hero-world">
+    <div class="title-paper cut" data-depth="10">
+      <h1><span class="vh">Hi, I'm Haziqah Ummira</span>
+        <span aria-hidden="true" class="t1"><i>Hi,</i> <i>I'm</i> <i>H<b>a</b>ziqah</i></span>
+        <span aria-hidden="true" class="t2">Ummira</span>
+        <svg aria-hidden="true" class="spark" viewBox="0 0 40 40"><path d="M20 2c2 11 6 16 18 18-12 2-16 7-18 18-2-11-6-16-18-18C14 18 18 13 20 2z"/></svg>
+      </h1>
+    </div>
+    <p class="slips degree" data-depth="6">
+      <span>Bachelor</span> <span>of</span> <span>Technology</span> <span>in</span> <span class="hot">Cloud Computing and Application</span> <span>with Honours</span>
+    </p>
+    <div class="ctas"><a class="btn" href="#projects">View Projects</a><a class="btn line" href="#certifications">Certifications &amp; Credly</a></div>
+
+    <div class="portrait" data-depth="14">
+      <img src="assets/img/haziqah-cutout.webp" width="689" height="1263" alt="Nurul Haziqah Ummira, smiling, in a maroon hijab and floral dress with a lilac handbag" fetchpriority="high">
+      <p class="note open" style="--r:7deg"><span class="tape"></span><mark>Open for</mark> Opportunities</p>
+      <svg class="scribble s-open" viewBox="0 0 90 60" aria-hidden="true"><path d="M86 8C62 4 34 14 12 44M12 44l3-19M12 44l18-7"/></svg>
+    </div>
+
+    <div class="toy h-cloud" data-toy="cloud" data-depth="26"><img src="assets/toys/cloud.webp" alt=""></div>
+    <p class="note n-cloud" style="--r:-5deg" data-depth="18"><span class="tape"></span><mark>AWS</mark> Cloud architecture</p>
+    <div class="toy h-board" data-toy="board" data-depth="34"><img src="assets/toys/board.webp" alt=""></div>
+    <p class="note n-board" style="--r:4deg" data-depth="20"><span class="tape"></span><mark>Campuspeed</mark> Raspberry Pi and IoT</p>
+    <div class="toy h-phone" data-toy="phone" data-depth="24"><img src="assets/toys/phone.webp" alt=""></div>
+    <p class="note n-phone" style="--r:6deg" data-depth="16"><span class="tape"></span><mark>.NET MAUI</mark> Mobile apps</p>
+    <div class="toy h-drink" data-toy="drink" data-depth="38"><img src="assets/toys/drink.webp" alt=""></div>
+    <p class="note n-drink" style="--r:-6deg" data-depth="20"><span class="tape"></span><mark>RatingCafe</mark> Café rating app</p>
+    <p class="hint" aria-hidden="true">drag to spin</p>
+
+    <div class="intro-note cut">
+      <p>I'm <strong>Nurul Haziqah Ummira Binti Ahmad Zubir</strong> at Universiti Teknikal Malaysia Melaka (UTeM), turning ideas into practical applications, database systems, and cloud-connected solutions.</p>
     </div>
   </div>
+</section>
 
-
-
-  <!-- Header / Navigation -->
-  <header class="header">
-    <div class="nav-container">
-      <a href="#home" class="logo">
-        Hzqhmiera<span class="dot">.</span>
-      </a>
-
-      <!-- Desktop Nav -->
-      <nav class="nav-links">
-        <a href="#home" class="nav-link active">Home</a>
-        <a href="#about" class="nav-link">About</a>
-        <a href="#skills" class="nav-link">Skills</a>
-        <a href="#projects" class="nav-link">Projects</a>
-        <a href="#contact" class="nav-link">Contact</a>
-      </nav>
-
-      <div class="nav-actions">
-        <a href="#contact" class="cta-button-nav">Let's Talk</a>
-        <!-- Mobile Menu Toggle -->
-        <button class="menu-toggle" aria-label="Toggle Navigation">
-          <i class="fa-solid fa-bars"></i>
-        </button>
+<section id="about" class="sheet about">
+  <div class="wrap">
+    <header class="head"><p class="tab">About Me</p><h2>Academic &amp; Technical Journey</h2></header>
+    <div class="about-top">
+      <div class="bio">
+        <h3>Cloud &amp; Application Developer</h3>
+        <p>My academic journey has taken me from vocational education into <strong>Cloud Computing and Application</strong> at UTeM. Along the way, I've built hands-on experience with C++, C#, .NET MAUI, MySQL, web technologies, and AWS architecture.</p>
+        <p>I'm particularly interested in practical, easy-to-use software and cloud solutions spanning mobile applications, database-backed systems, and connected cloud/IoT architectures.</p>
       </div>
+      <dl class="stats">
+        <div class="slap" style="--r:-5deg"><dt>Degree CGPA</dt><dd>3.78</dd></div>
+        <div class="slap" style="--r:4deg"><dt>DVM CGPA</dt><dd>3.94</dd></div>
+        <div class="slap" style="--r:3deg"><dt>Credentials</dt><dd>6+</dd></div>
+        <div class="slap" style="--r:-3deg"><dt>Featured Projects</dt><dd>5+</dd></div>
+      </dl>
     </div>
-  </header>
 
-  <!-- Mobile Dropdown Menu -->
-  <div class="mobile-menu">
-    <a href="#home" class="mobile-link">Home</a>
-    <a href="#about" class="mobile-link">About</a>
-    <a href="#skills" class="mobile-link">Skills</a>
-    <a href="#projects" class="mobile-link">Projects</a>
-    <a href="#contact" class="mobile-link">Contact</a>
-    <a href="#contact" class="mobile-cta">Let's Talk</a>
+    <div class="exp">
+      <h3 class="sub">Experience &amp; Community</h3>
+      <article class="memo slap" style="--r:-2deg"><span class="tape"></span><h4>Mobile Developer Intern</h4><p>Digital Hub, UTeM (IoT Dept.)</p><p class="when">22 Apr – 6 Sep 2024</p></article>
+      <article class="memo b slap" style="--r:2.5deg"><span class="tape"></span><h4>Volunteer, MYFutureJobs Melaka</h4><p>Majlis TVET Negeri Melaka</p><p class="when">11 Jun 2025</p></article>
+    </div>
+
+    <h3 class="sub center">Education</h3>
+    <div class="route">
+      <svg class="route-line" aria-hidden="true"><path/></svg>
+      <div class="toy flyer" data-toy="plane" data-route aria-hidden="true"><img src="assets/toys/plane.webp" alt=""></div>
+      <ol>
+        <li><div class="crest"><img src="assets/img/logo_utem.webp" alt="UTeM logo" loading="lazy"></div><div class="stop"><p class="lvl">Bachelor's Degree, current</p><h4>Bachelor of Technology in Cloud Computing and Application with Honours</h4><p>Universiti Teknikal Malaysia Melaka (UTeM)</p><p class="grade">CGPA 3.78</p></div></li>
+        <li><div class="crest"><img src="assets/img/logo_kv.webp" alt="Kolej Vokasional logo" loading="lazy"></div><div class="stop"><p class="lvl">Diploma Vokasional Malaysia (DVM)</p><h4>Diploma in Database Management System and Web Application Technology</h4><p>Kolej Vokasional Datuk Seri Abu Zahar Isnin</p><p class="grade">CGPA 3.94</p></div></li>
+        <li><div class="crest"><img src="assets/img/logo_kv.webp" alt="Kolej Vokasional logo" loading="lazy"></div><div class="stop"><p class="lvl">Sijil Vokasional Malaysia (SVM)</p><h4>Database Management System and Web Application Technology</h4><p>Kolej Vokasional Datuk Seri Abu Zahar Isnin</p><p class="grade">CGPA 3.84</p></div></li>
+        <li><div class="crest"><img src="assets/img/logo_smkdt.webp" alt="SMK Durian Tunggal logo" loading="lazy"></div><div class="stop"><p class="lvl">Lower Secondary</p><h4>PT3</h4><p>SMK Durian Tunggal</p><p class="grade">6A 3B</p></div></li>
+        <li><div class="crest"><img src="assets/img/logo_skdt.webp" alt="SK Durian Tunggal logo" loading="lazy"></div><div class="stop"><p class="lvl">Primary Education</p><h4>UPSR</h4><p>SK Durian Tunggal</p><p class="grade">4A 1B 1C</p></div></li>
+      </ol>
+    </div>
   </div>
+</section>
 
-  <section id="home" class="hero-section">
-
-    <div class="section-container hero-grid">
-      <!-- Interactive Geometric Glass Art (now on the left) -->
-      <div class="hero-visual">
-        <div class="visual-wrapper">
-          <!-- Avatar Profile Photo -->
-          <div class="avatar-profile-photo-container">
-            <!-- Decorative Glass Bow Ribbon -->
-            <svg class="profile-bow" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <!-- Left Loop -->
-              <path d="M 50 45 C 30 20, 10 30, 20 55 C 28 65, 45 52, 50 45 Z" fill="rgba(255, 255, 255, 0.35)" stroke="rgba(255, 255, 255, 0.85)" stroke-width="2.5" stroke-linejoin="round"/>
-              <!-- Right Loop -->
-              <path d="M 50 45 C 70 20, 90 30, 80 55 C 72 65, 55 52, 50 45 Z" fill="rgba(255, 255, 255, 0.35)" stroke="rgba(255, 255, 255, 0.85)" stroke-width="2.5" stroke-linejoin="round"/>
-              <!-- Left Tail -->
-              <path d="M 46 50 C 35 65, 20 85, 25 90 C 30 92, 43 75, 48 58 Z" fill="rgba(255, 255, 255, 0.25)" stroke="rgba(255, 255, 255, 0.8)" stroke-width="2.5" stroke-linejoin="round"/>
-              <!-- Right Tail -->
-              <path d="M 54 50 C 65 65, 80 85, 75 90 C 70 92, 57 75, 52 58 Z" fill="rgba(255, 255, 255, 0.25)" stroke="rgba(255, 255, 255, 0.8)" stroke-width="2.5" stroke-linejoin="round"/>
-              <!-- Center Knot -->
-              <rect x="44" y="40" width="12" height="12" rx="4" fill="rgba(255, 255, 255, 0.45)" stroke="rgba(255, 255, 255, 0.85)" stroke-width="2.5" stroke-linejoin="round"/>
-              <!-- Fold details inside loops -->
-              <path d="M 32 46 C 36 44, 42 45, 46 47" stroke="rgba(255, 255, 255, 0.6)" stroke-width="2" stroke-linecap="round"/>
-              <path d="M 68 46 C 64 44, 58 45, 54 47" stroke="rgba(255, 255, 255, 0.6)" stroke-width="2" stroke-linecap="round"/>
-            </svg>
-            <div class="photo-wrapper">
-              <img src="profile.jpg?v=2" alt="Hzqhmiera" class="avatar-profile-photo">
-            </div>
-          </div>
-        </div>
+<section id="skills" class="sheet dusk skills">
+  <div class="wrap">
+    <header class="head"><p class="tab">My Stack</p><h2>Technical Expertise</h2></header>
+    <div class="stack">
+      <div class="pile p1">
+        <div class="glyph" aria-hidden="true"><span>&lt;</span><span>/</span><span>&gt;</span></div>
+        <h3>Programming &amp; Web</h3>
+        <ul><li style="--r:-2deg">C++ &amp; C# <em>Core</em></li><li style="--r:1.5deg">HTML5 &amp; CSS3 <em>Core</em></li><li style="--r:-1deg">JavaScript &amp; React/Vite <em>Hands-on</em></li></ul>
       </div>
-
-      <!-- Hero Content (now on the right) -->
-      <div class="hero-content">
-        <div class="badge">
-          <span class="badge-dot"></span>
-          <span>Open for Opportunities</span>
-        </div>
-        <h1 class="hero-title">
-          Hi, I'm Haziqah <span class="highlight-text">Ummira</span>
-        </h1>
-        <h2 class="hero-subtitle">
-          Bachelor of Technology in <span class="sub-specialty">Cloud Computing and Application with Honours</span>
-        </h2>
-        <p class="hero-description">
-          Designing scalable, resilient cloud architectures and deploying automated modern infrastructures. Dedicated to building secure, high-performance systems.
-        </p>
-        <div class="hero-ctas">
-          <sakuga-button data-goto="#projects">View Projects</sakuga-button>
-          <sakuga-button variant="secondary" data-goto="#contact">Get in Touch</sakuga-button>
-        </div>
+      <div class="pile p2">
+        <div class="toy" data-toy="phone"><img src="assets/toys/phone.webp" alt="" loading="lazy"></div>
+        <h3>Mobile &amp; Desktop</h3>
+        <ul><li style="--r:2deg">.NET MAUI &amp; XAML <em>Hands-on</em></li><li style="--r:-1.5deg">Visual Studio <em>Hands-on</em></li></ul>
+      </div>
+      <div class="pile p3">
+        <div class="toy" data-toy="cloud"><img src="assets/toys/cloud.webp" alt="" loading="lazy"></div>
+        <h3>Cloud, IoT &amp; Databases</h3>
+        <ul><li style="--r:-1.5deg">AWS (EC2, VPC, S3, RDS, ELB) <em>Hands-on</em></li><li style="--r:1.5deg">MySQL &amp; Raspberry Pi / IoT <em>Hands-on</em></li><li style="--r:-1deg">Git, GitHub &amp; VS Code <em>Daily</em></li></ul>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- About Section -->
-  <section id="about" class="about-section">
-    <div class="section-container">
-      <div class="section-header text-center">
-        <span class="section-badge">About Me</span>
-        <h2 class="section-title">Academic & Technical Journey</h2>
-      </div>
+<section id="projects" class="projects">
+  <div class="wrap">
+    <header class="head on-sky cut"><p class="tab">Selected Work</p><h2>Projects &amp; Contributions</h2></header>
+    <article class="proj">
+      <div class="toy" data-toy="car"><img src="assets/toys/car.webp" alt="" loading="lazy"></div>
+      <div class="card cut k1"><h3>CAMPUSPEED <small>IoT Speed Monitoring</small></h3>
+        <p class="tags"><span>FYP</span> <span>IoT</span> <span>AWS</span> <span>React / Vite</span></p>
+        <p>Cost-optimized IoT-based speed monitoring and warning concept using Raspberry Pi, AWS, and a React/Vite dashboard (in active development).</p>
+        <p class="links"><a class="btn small" target="_blank" rel="noopener noreferrer" href="https://github.com/hzqhummira/campus_speed">Source Code<span class="vh"> for CAMPUSPEED on GitHub, opens in a new tab</span></a></p></div>
+    </article>
+    <article class="proj flip">
+      <div class="toy" data-toy="mug"><img src="assets/toys/mug.webp" alt="" loading="lazy"></div>
+      <div class="card cut k2"><h3>RatingCafe &amp; ChartRatingCafe</h3>
+        <p class="tags"><span>.NET MAUI</span> <span>C#</span> <span>XAML</span></p>
+        <p>Mobile café rating applications built with .NET MAUI and XAML, including rating, chart visualization, and review views.</p>
+        <p class="links"><a class="btn small" target="_blank" rel="noopener noreferrer" href="https://github.com/hzqhummira/RatingCafe">RatingCafe<span class="vh"> on GitHub, opens in a new tab</span></a><a class="btn small" target="_blank" rel="noopener noreferrer" href="https://github.com/hzqhummira/ChartRatingCafe">ChartRatingCafe<span class="vh"> on GitHub, opens in a new tab</span></a></p></div>
+    </article>
+    <article class="proj">
+      <div class="toy" data-toy="database"><img src="assets/toys/database.webp" alt="" loading="lazy"></div>
+      <div class="card cut k3"><h3>EXPAID, RentalCar &amp; MealMind</h3>
+        <p class="tags"><span>C++</span> <span>MySQL</span> <span>Web &amp; AWS</span></p>
+        <p>EXPAID console project/feedback log (C++/MySQL), RentalCar web interface, and AWS cloud architecture design contribution for team project MealMind.</p>
+        <p class="links"><a class="btn small" target="_blank" rel="noopener noreferrer" href="https://github.com/hzqhummira/EXPAID">EXPAID<span class="vh"> on GitHub, opens in a new tab</span></a><a class="btn small" target="_blank" rel="noopener noreferrer" href="https://github.com/hzqhummira/rentalcar">RentalCar<span class="vh"> on GitHub, opens in a new tab</span></a></p></div>
+    </article>
+  </div>
+</section>
 
-      <div class="about-grid">
-        <div class="about-text-content">
-          <div class="paper-panel">
-          <h3 class="about-heading">Cloud & Web Technology Specialist</h3>
-          <p class="about-p">
-            I am currently pursuing a <strong>Bachelor of Technology in Cloud Computing and Application with Honours</strong>. I am fascinated by distributed architectures, infrastructure as code, virtualized networks, and mobile application development. My academic and vocational training builds expertise in database management systems and scalable web application development.
-          </p>
-          <p class="about-p">
-            With a background in mobile app development, system administration, and web technologies, I combine automation with performance optimizations to deploy resilient cloud applications.
-          </p>
-          </div>
-
-          <!-- Stats Row (Moved here) -->
-          <div class="about-stats">
-            <div class="stat-card">
-              <span class="stat-num">3.73</span>
-              <span class="stat-label">Current CGPA</span>
-            </div>
-            <div class="stat-card">
-              <span class="stat-num">10+</span>
-              <span class="stat-label">Deployments</span>
-            </div>
-            <div class="stat-card">
-              <span class="stat-num">15+</span>
-              <span class="stat-label">Lab Projects</span>
-            </div>
-            <div class="stat-card">
-              <span class="stat-num">100%</span>
-              <span class="stat-label">Cloud Enthusiast</span>
-            </div>
-          </div>
-
-          <h3 class="about-heading" style="margin-top: 40px; text-align: center;">Professional Experience</h3>
-          <div class="experience-container" style="margin-bottom: 48px;">
-            <div class="edu-card">
-              <div class="edu-icon">
-                <i class="fa-solid fa-briefcase"></i>
-              </div>
-              <div class="edu-info">
-                <h4>Mobile Application Developer (Internship)</h4>
-                <p class="edu-meta">Digital Hub | April 2024 - September 2024</p>
-              </div>
-            </div>
-          </div>
-
-          <h3 class="about-heading" style="text-align: center;">Education</h3>
-          
-          <div class="timeline-container">
-            <div class="timeline-line"></div>
-            
-            <!-- Timeline Item 1: Degree -->
-            <div class="timeline-item">
-              <div class="timeline-node img-node">
-                <img src="logo_utem.png" alt="UTeM Logo">
-              </div>
-              <div class="timeline-content">
-                <span class="timeline-type">Education - Degree</span>
-                <h4>Bachelor of Technology in Cloud Computing and Application with Honours</h4>
-                <p class="timeline-school">Universiti Teknikal Malaysia Melaka (UTeM)</p>
-                <p class="timeline-date">Expected 2027</p>
-              </div>
-            </div>
-
-            <!-- Timeline Item 2: Diploma -->
-            <div class="timeline-item">
-              <div class="timeline-node img-node">
-                <img src="logo_kv.png" alt="KV Logo">
-              </div>
-              <div class="timeline-content">
-                <span class="timeline-type">Education - Diploma</span>
-                <h4>Diploma Teknologi Sistem Pengurusan Pangkalan Data dan Aplikasi Web</h4>
-                <p class="timeline-school">Kolej Vokasional Datu Seri Abu Zahar</p>
-                <p class="timeline-date">CGPA: 3.93</p>
-              </div>
-            </div>
-
-            <!-- Timeline Item 3: SVM -->
-            <div class="timeline-item">
-              <div class="timeline-node img-node">
-                <img src="logo_kv.png" alt="KV Logo">
-              </div>
-              <div class="timeline-content">
-                <span class="timeline-type">Education - SVM</span>
-                <h4>Sijil Vokasional Malaysia (SVM)</h4>
-                <p class="timeline-school">Kolej Vokasional Datu Seri Abu Zahar</p>
-                <p class="timeline-date">SVM CGPA: 3.84</p>
-              </div>
-            </div>
-
-            <!-- Timeline Item 4: PT3 -->
-            <div class="timeline-item">
-              <div class="timeline-node img-node">
-                <img src="logo_smkdt.png" alt="SMK Logo">
-              </div>
-              <div class="timeline-content">
-                <span class="timeline-type">Education - Secondary School</span>
-                <h4>PT3</h4>
-                <p class="timeline-school">SMK Durian Tunggal</p>
-                <p class="timeline-date">Result: 6A 3B</p>
-              </div>
-            </div>
-
-            <!-- Timeline Item 5: UPSR -->
-            <div class="timeline-item">
-              <div class="timeline-node img-node">
-                <img src="logo_skdt.png" alt="SK Logo">
-              </div>
-              <div class="timeline-content">
-                <span class="timeline-type">Education - Primary School</span>
-                <h4>UPSR</h4>
-                <p class="timeline-school">SK Durian Tunggal</p>
-                <p class="timeline-date">Result: 4A 1B 1C</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+<section id="certifications" class="sheet certs">
+  <div class="wrap">
+    <header class="head"><p class="tab">Credly &amp; Certificates</p><h2>Certifications &amp; Training</h2></header>
+    <div class="board">
+      <div class="issuer aws"><h3>AWS Academy</h3>
+        <ul>
+          <li><h4>Cloud Foundations</h4><p>Training badge, issued 9 Jun 2025</p><a target="_blank" rel="noopener noreferrer" href="https://www.credly.com/users/haziqah-ummira">Verify on Credly<span class="vh">: Cloud Foundations, opens in a new tab</span></a></li>
+          <li><h4>Cloud Security Builder</h4><p>Training badge, issued 11 Jan 2026</p><a target="_blank" rel="noopener noreferrer" href="https://www.credly.com/users/haziqah-ummira">Verify on Credly<span class="vh">: Cloud Security Builder, opens in a new tab</span></a></li>
+          <li><h4>Cloud Security Foundations</h4><p>Training badge, issued 14 Oct 2026</p><a target="_blank" rel="noopener noreferrer" href="https://www.credly.com/users/haziqah-ummira">Verify on Credly<span class="vh">: Cloud Security Foundations, opens in a new tab</span></a></li>
+        </ul></div>
+      <div class="issuer redhat"><h3>Red Hat Academy</h3>
+        <ul>
+          <li><h4>Python Programming (AD141 – RHA, v9.0)</h4><p>Course attendance, issued 25 Jul 2026</p><a target="_blank" rel="noopener noreferrer" href="https://www.credly.com/users/haziqah-ummira">Verify on Credly<span class="vh">: Python Programming, opens in a new tab</span></a></li>
+          <li><h4>OpenStack Administration I</h4><p>Course attendance, issued 20 Aug 2026</p><a target="_blank" rel="noopener noreferrer" href="https://www.credly.com/users/haziqah-ummira">Verify on Credly<span class="vh">: OpenStack Administration I, opens in a new tab</span></a></li>
+        </ul></div>
+      <div class="issuer cisco">
+        <a class="scan slap" style="--r:3deg" target="_blank" rel="noopener noreferrer" href="assets/img/cisco-it-essentials-certificate.png"><span class="tape"></span><span class="tape t2"></span><img src="assets/img/cisco-cert-thumb.webp" width="900" height="636" loading="lazy" alt="Cisco Networking Academy IT Essentials certificate of course completion awarded to Nurul Haziqah Ummira Ahmad Zubir, 11 March 2024"></a>
+        <h3>Cisco Networking Academy</h3><h4>IT Essentials</h4><p>Certificate of Course Completion, 11 Mar 2024</p><a target="_blank" rel="noopener noreferrer" href="assets/img/cisco-it-essentials-certificate.png">View Certificate<span class="vh">, opens in a new tab</span></a></div>
     </div>
-  </section>
+    <p class="all"><a class="btn" target="_blank" rel="noopener noreferrer" href="https://www.credly.com/users/haziqah-ummira">View All Badges on Credly<span class="vh">, opens in a new tab</span></a></p>
+  </div>
+</section>
 
-  <!-- Skills Section -->
-  <section id="skills" class="skills-section">
-    <div class="section-container">
-      <div class="section-header text-center">
-        <span class="section-badge">My Stack</span>
-        <h2 class="section-title">Technical Expertise</h2>
-      </div>
-
-      <div class="skills-grid">
-        <!-- Skill Category 1 -->
-        <div class="skill-cat-card">
-          <div class="cat-header">
-            <i class="fa-solid fa-server"></i>
-            <h3>Cloud & Infrastructure</h3>
-          </div>
-          <ul class="skill-list">
-            <li>
-              <span>Amazon Web Services (AWS)</span>
-              <span class="level-badge">Advanced</span>
-            </li>
-            <li>
-              <span>Google Cloud Platform (GCP)</span>
-              <span class="level-badge">Intermediate</span>
-            </li>
-            <li>
-              <span>Virtualization & VPCs</span>
-              <span class="level-badge">Advanced</span>
-            </li>
-            <li>
-              <span>Linux System Administration</span>
-              <span class="level-badge">Intermediate</span>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Skill Category 2 -->
-        <div class="skill-cat-card">
-          <div class="cat-header">
-            <i class="fa-solid fa-gears"></i>
-            <h3>DevOps & Automation</h3>
-          </div>
-          <ul class="skill-list">
-            <li>
-              <span>Docker & Containers</span>
-              <span class="level-badge">Advanced</span>
-            </li>
-            <li>
-              <span>Kubernetes Orchestration</span>
-              <span class="level-badge">Intermediate</span>
-            </li>
-            <li>
-              <span>Git & Version Control</span>
-              <span class="level-badge">Advanced</span>
-            </li>
-            <li>
-              <span>CI/CD Pipelines</span>
-              <span class="level-badge">Intermediate</span>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Skill Category 3 -->
-        <div class="skill-cat-card">
-          <div class="cat-header">
-            <i class="fa-solid fa-code"></i>
-            <h3>Development & Tools</h3>
-          </div>
-          <ul class="skill-list">
-            <li>
-              <span>Python (Scripting)</span>
-              <span class="level-badge">Advanced</span>
-            </li>
-            <li>
-              <span>HTML5 & CSS3 (Tailwind/Vanilla)</span>
-              <span class="level-badge">Advanced</span>
-            </li>
-            <li>
-              <span>JavaScript (ES6+)</span>
-              <span class="level-badge">Intermediate</span>
-            </li>
-            <li>
-              <span>SQL & Relational Databases</span>
-              <span class="level-badge">Intermediate</span>
-            </li>
-          </ul>
+<section id="contact" class="contact">
+  <div class="wrap">
+    <header class="head on-sky cut"><p class="tab">Get In Touch</p><h2>Let's connect and create something meaningful.</h2><p class="lead">Open to conversations about software development, cloud computing, and opportunities.</p></header>
+    <form class="postcard" action="mailto:hzqhummira@gmail.com" method="post" enctype="text/plain">
+      <div class="write">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required placeholder="Tell me about your project or opportunity..."></textarea><p class="err" id="e-message"></p>
+        <div class="pair">
+          <div><label for="name">Your Name</label><input id="name" name="name" autocomplete="name" required placeholder="Your name"><p class="err" id="e-name"></p></div>
+          <div><label for="email">Email Address</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"><p class="err" id="e-email"></p></div>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- Projects Section -->
-  <section id="projects" class="projects-section">
-    <div class="section-container">
-      <div class="section-header text-center">
-        <span class="section-badge">Case Studies</span>
-        <h2 class="section-title">Selected Projects</h2>
+      <div class="address">
+        <div class="stamp" aria-hidden="true"><img src="assets/img/haziqah-cutout.webp" alt="" loading="lazy"></div>
+        <div class="toy c-plane" data-toy="plane" data-send aria-hidden="true"><img src="assets/toys/plane.webp" alt="" loading="lazy"></div>
+        <dl><dt>Email Me</dt><dd><a href="mailto:hzqhummira@gmail.com">hzqhummira@gmail.com</a></dd><dt>Location</dt><dd>Durian Tunggal, Melaka, Malaysia</dd></dl>
+        <p class="social"><a target="_blank" rel="noopener noreferrer" href="https://github.com/hzqhummira">GitHub</a><a target="_blank" rel="noopener noreferrer" href="https://www.credly.com/users/haziqah-ummira">Credly</a></p>
+        <button class="btn" type="submit">Send Message</button>
+        <p class="status" role="status">Opens your email app with this message filled in.</p>
       </div>
+    </form>
+  </div>
+</section>
+</main>
 
-      <div class="projects-grid">
-        <!-- Project 1 -->
-        <div class="project-card">
-          <div class="project-cover">
-            <div class="project-cover-grid"></div>
-            <div class="project-cover-icon">
-              <i class="fa-solid fa-cloud-arrow-up"></i>
-            </div>
-          </div>
-          <div class="project-body">
-            <div class="project-meta">
-              <span class="proj-tag">AWS</span>
-              <span class="proj-tag">S3 / EC2</span>
-            </div>
-            <h3 class="project-title">Cloud File Hosting Platform</h3>
-            <p class="project-desc">
-              Designed a secure, multi-tier Web App hosting file uploads to AWS S3. Utilized EC2 auto-scaling groups and an RDS database for metadata persistence.
-            </p>
-          </div>
-          <div class="project-footer">
-            <a href="https://github.com" target="_blank" class="proj-link">
-              <i class="fa-brands fa-github"></i> Source Code
-            </a>
-            <a href="#" class="proj-link demo">
-              <i class="fa-solid fa-square-arrow-up-right"></i> Live Demo
-            </a>
-          </div>
-        </div>
-
-        <!-- Project 2 -->
-        <div class="project-card">
-          <div class="project-cover">
-            <div class="project-cover-grid"></div>
-            <div class="project-cover-icon">
-              <i class="fa-solid fa-network-wired"></i>
-            </div>
-          </div>
-          <div class="project-body">
-            <div class="project-meta">
-              <span class="proj-tag">Docker</span>
-              <span class="proj-tag">GitHub Actions</span>
-            </div>
-            <h3 class="project-title">CI/CD Automation Pipeline</h3>
-            <p class="project-desc">
-              Engineered a containerized development workflow that automatically builds, tests, and deploys microservices to production upon Github commits.
-            </p>
-          </div>
-          <div class="project-footer">
-            <a href="https://github.com" target="_blank" class="proj-link">
-              <i class="fa-brands fa-github"></i> Source Code
-            </a>
-            <a href="#" class="proj-link demo">
-              <i class="fa-solid fa-square-arrow-up-right"></i> Live Demo
-            </a>
-          </div>
-        </div>
-
-        <!-- Project 3 -->
-        <div class="project-card">
-          <div class="project-cover">
-            <div class="project-cover-grid"></div>
-            <div class="project-cover-icon">
-              <i class="fa-solid fa-bolt"></i>
-            </div>
-          </div>
-          <div class="project-body">
-            <div class="project-meta">
-              <span class="proj-tag">Serverless</span>
-              <span class="proj-tag">Python</span>
-            </div>
-            <h3 class="project-title">Serverless API Endpoint</h3>
-            <p class="project-desc">
-              Developed a high-availability serverless back-end. Deployed AWS Lambda functions triggered by API Gateway, connecting securely with DynamoDB tables.
-            </p>
-          </div>
-          <div class="project-footer">
-            <a href="https://github.com" target="_blank" class="proj-link">
-              <i class="fa-brands fa-github"></i> Source Code
-            </a>
-            <a href="#" class="proj-link demo">
-              <i class="fa-solid fa-square-arrow-up-right"></i> Live Demo
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact Section -->
-  <section id="contact" class="contact-section">
-    <div class="section-container">
-      <div class="contact-grid">
-        <div class="contact-info-block">
-          <span class="section-badge">Get In Touch</span>
-          <h2 class="contact-main-title">Let's build something scalable.</h2>
-          <p class="contact-intro">
-            Have an open opportunity, collaboration idea, or question? Feel free to reach out. I'm responsive via email and LinkedIn.
-          </p>
-
-          <div class="contact-methods">
-            <div class="contact-item">
-              <div class="contact-item-icon">
-                <i class="fa-solid fa-envelope"></i>
-              </div>
-              <div class="contact-item-text">
-                <span class="contact-label">Email Me</span>
-                <a href="mailto:haziqahummira@gmail.com" class="contact-value">haziqahummira@gmail.com</a>
-              </div>
-            </div>
-            <div class="contact-item">
-              <div class="contact-item-icon">
-                <i class="fa-solid fa-location-dot"></i>
-              </div>
-              <div class="contact-item-text">
-                <span class="contact-label">Location</span>
-                <span class="contact-value">Durian Tunggal, Melaka, Malaysia</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="social-links">
-            <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn">
-              <i class="fa-brands fa-linkedin-in"></i>
-            </a>
-            <a href="https://github.com" target="_blank" aria-label="GitHub">
-              <i class="fa-brands fa-github"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- Contact Form -->
-        <div class="contact-form-container">
-          <form class="contact-form" action="#" method="POST">
-            <div class="form-group-row">
-              <div class="form-group">
-                <label for="name">Your Name</label>
-                <input type="text" id="name" required placeholder="John Doe">
-              </div>
-            </div>
-            <div class="form-group">
-              <label for="email">Email Address</label>
-              <input type="email" id="email" required placeholder="john@example.com">
-            </div>
-            <div class="form-group">
-              <label for="message">Message</label>
-              <textarea id="message" rows="5" required placeholder="Tell me about your project..."></textarea>
-            </div>
-            <div class="form-submit">
-              <sakuga-button type="submit" id="send-btn">Send Message</sakuga-button>
-            </div>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer-bar">
-    <div class="section-container footer-content">
-      <span class="footer-logo">Hzqhmiera<span class="dot">.</span></span>
-      <p class="copyright">&copy; 2026 Hzqhmiera. All rights reserved.</p>
-      <div class="scroll-top" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
-        <i class="fa-solid fa-arrow-up"></i>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Sakuga VFX toast (anime-style notification) -->
-  <sakuga-toast id="toast" class="site-toast" message="Message sent!"></sakuga-toast>
-
-  <!-- Scripts -->
-  <!-- Sakuga VFX components (MIT, github.com/finktheartist/sakuga-vfx), loaded as plain scripts -->
-  <script src="vendor/sakuga-vfx/button.js?v=2"></script>
-  <script src="vendor/sakuga-vfx/toast.js?v=2"></script>
-  <script src="three-scene.js?v=6"></script>
-  <script src="script.js?v=44"></script>
+<footer class="foot">
+  <a class="logo" href="#home">Hzqhmiera<span>.</span></a>
+  <p>© 2026 Nurul Haziqah Ummira. All rights reserved.</p>
+  <p class="foot-act"><button type="button" class="again">Jump in again</button><a href="#home">Back to top</a></p>
+</footer>
+<script src="js/site.js" defer></script>
 </body>
 </html>
